@@ -17,3 +17,19 @@ With The Help Of The Live Chat Feature You Can Chat With Me In Realtime. You Can
 
 ## Home Section
 **Coming Soon**
+
+## Hobbies Section
+**Coming Soon**
+
+## Skills Section
+**Coming Soon**
+
+## Projects Section
+**Coming Soon**
+
+## Videos Section
+**Coming Soon**
+
+## Contacts Section
+**Coming Soon**
+
